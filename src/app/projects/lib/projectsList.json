@@ -107,6 +107,26 @@
       "github": "https://github.com/cyriellecoul/PortFolio",
       "android": "",
       "ios": ""
+    },
+    {
+      "tags": [
+         "Android",
+        "Kotlin",
+        "Jetpack Compose",
+        "Postman",
+        "Git",
+        "Planisware",
+        "Android Studio",
+        "BrowserStack",
+        "API REST",
+        "Figma",
+        "SourceTree"
+      ],
+      "featured": true,
+      "live": "https://chronoapp.quebec/",
+      "github": "",
+      "android": "https://play.google.com/store/search?q=chrono&c=apps",
+      "ios": "https://apps.apple.com/ca/app/chrono-titres-et-trajets/id1261397728?l=fr-CA"
     }
   ]
 }

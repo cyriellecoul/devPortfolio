@@ -1,7 +1,7 @@
 
 "use client";
 
-import { Database, Layout, Settings, Smartphone } from "lucide-react";
+import { BugPlay, Database, Layout, Smartphone } from "lucide-react";
 import { useAppContext } from "@/context/app-context";
 
 export default function SkillsPage() {
@@ -9,9 +9,14 @@ export default function SkillsPage() {
 
   const skillCategories = [
     {
+      title: t.skills.quality,
+      icon: <BugPlay className="w-8 h-8 text-secondary" />,
+      skills: t.skills.qualitySkills
+    },
+    {
       title: t.skills.mobile,
       icon: <Smartphone className="w-8 h-8 text-secondary" />,
-      skills: ["Java", "Objective-C", "React Native", "Xcode", "Android Studio", "Android SDK"]
+      skills: ["Kotlin", "Jetpack Compose", "Java", "Objective-C", "React Native", "Xcode", "Android Studio", "Android SDK"]
     },
     {
       title: t.skills.frontend, 
@@ -23,12 +28,6 @@ export default function SkillsPage() {
       icon: <Database className="w-8 h-8 text-secondary" />,
       skills: ["Node.js", "MongoDB", "Firebase", "Docker", "Postman", "Ngrok", "RESTful API", "NoSQL"]
     },
-    {
-      title: t.skills.tools, 
-      icon: <Settings className="w-8 h-8 text-secondary" />,
-      skills: ["Git", "GitHub", "Atlassian (Bitbucket, Jira, Confluence)", "SourceTree", "Figma", "Agile Methodologies (Scrum)", "Selenium Webdriver"]
-    },
-
   ];
 
   return (
@@ -50,7 +49,7 @@ export default function SkillsPage() {
             <div className="grid grid-cols-1 gap-3">
               {category.skills.map((skill, j) => (
                 <div key={j} className="flex items-center gap-3">
-                  <div className="w-1.5 h-1.5 rounded-full bg-secondary" />
+                  <div className="w-1.5 h-1.5 shrink-0 rounded-full bg-secondary" />
                   <span className="text-muted-foreground font-medium">{skill}</span>
                 </div>
               ))}

@@ -1,0 +1,26 @@
+# Ignore node modules and Next.js build output
+node_modules/
+.next/
+
+# Optional: Ignore build output
+out/
+build/
+# Optional: Ignore environment variable files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Optional: Ignore log files
+logs/
+*.log
+
+# Optional: Ignore coverage reports
+coverage/
+# Optional: Ignore editor-specific files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

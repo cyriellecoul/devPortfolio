@@ -58,7 +58,7 @@ export default function Home() {
           {t.hero.personnalText}
         </p>
         <p className="font-body text-base text-muted-foreground mb-10 max-w-6xl leading-relaxed animate-in fade-in slide-in-from-bottom-6 duration-1000">
-          <strong>{t.hero.languagesWebTitle}</strong>{t.hero.languagesWeb}<br /> <strong>{t.hero.languagesMobileTitle}</strong>{t.hero.languagesMobile} <br /> <strong>{t.hero.DevOpsTitle}</strong>{t.hero.DevOpsSkills}
+          <strong>{t.hero.qualityTitle}</strong>{t.hero.qualitySkills}<br /> <strong>{t.hero.languagesWebTitle}</strong>{t.hero.languagesWeb}<br /> <strong>{t.hero.languagesMobileTitle}</strong>{t.hero.languagesMobile}
         </p>
         <div className="flex flex-col sm:flex-row gap-4 animate-in fade-in slide-in-from-bottom-8 duration-1000">
           <Button asChild size="lg" className="bg-primary text-white h-14 px-8 text-base">
@@ -82,33 +82,8 @@ export default function Home() {
       {/* Quick Features */}
       <section className="bg-card py-20 border-y">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-3 gap-12 mb-16">
-            {[
-              {
-                icon: <Code2 className="w-10 h-10 text-secondary" />,
-                title: t.features.modernStack,
-                desc: t.features.modernStackDesc
-              },
-              {
-                icon: <Smartphone className="w-10 h-10 text-secondary" />,
-                title: t.features.mobileFirst,
-                desc: t.features.mobileFirstDesc
-              },
-              {
-                icon: <Lightbulb className="w-10 h-10 text-secondary" />,
-                title: t.features.teamWork,
-                desc: t.features.teamWorkDesc
-              }
-            ].map((feature, i) => (
-              <div key={i} className="flex flex-col items-center text-center p-6 rounded-2xl border bg-background hover:shadow-lg transition-shadow">
-                <div className="mb-4">{feature.icon}</div>
-                <h3 className="font-headline text-xl font-bold text-primary mb-2">{feature.title}</h3>
-                <p className="text-muted-foreground">{feature.desc}</p>
-              </div>
-            ))}
-          </div>
           {/* New Features with Bullet Points */}
-          <div className="grid md:grid-cols-3 gap-12">
+          <div className="grid md:grid-cols-3 gap-12 mb-16">
             {[
               {
                 icon: <BugPlay className="w-10 h-10 text-secondary" />,
@@ -134,6 +109,31 @@ export default function Home() {
                     <li key={idx}>{point}</li>
                   ))}
                 </ul>
+              </div>
+            ))}
+          </div>
+          <div className="grid md:grid-cols-3 gap-12">
+            {[
+              {
+                icon: <Code2 className="w-10 h-10 text-secondary" />,
+                title: t.features.modernStack,
+                desc: t.features.modernStackDesc
+              },
+              {
+                icon: <Smartphone className="w-10 h-10 text-secondary" />,
+                title: t.features.mobileFirst,
+                desc: t.features.mobileFirstDesc
+              },
+              {
+                icon: <Lightbulb className="w-10 h-10 text-secondary" />,
+                title: t.features.teamWork,
+                desc: t.features.teamWorkDesc
+              }
+            ].map((feature, i) => (
+              <div key={i} className="flex flex-col items-center text-center p-6 rounded-2xl border bg-background hover:shadow-lg transition-shadow">
+                <div className="mb-4">{feature.icon}</div>
+                <h3 className="font-headline text-xl font-bold text-primary mb-2">{feature.title}</h3>
+                <p className="text-muted-foreground">{feature.desc}</p>
               </div>
             ))}
           </div>

@@ -35,6 +35,12 @@
       "description": "Project 5 image of old portfolio website",
       "imageUrl": "/old_PF.png",
       "imageHint": "A placeholder image for project 5"
+    },
+    {
+      "id": "project6",
+      "description": "Chrono public transit app logo",
+      "imageUrl": "/logo-chrono.svg",
+      "imageHint": "Chrono public transit app logo"
     }
   ]
 }

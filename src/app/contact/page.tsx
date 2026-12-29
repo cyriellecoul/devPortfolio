@@ -3,6 +3,7 @@
 
 import { Button } from "@/components/ui/button";
 import { Mail, Phone, MapPin, Linkedin, Download, Github, ExternalLink } from "lucide-react";
+import { FaceSlightlySmilingPlus } from "lucide-react-latest";
 import Link from "next/link";
 import { useAppContext } from "@/context/app-context";
 
@@ -12,7 +13,10 @@ export default function ContactPage() {
   return (
     <div className="container mx-auto px-4 py-20">
       <div className="text-center mb-16 max-w-2xl mx-auto">
-        <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary mb-4">{t.contact.title}</h1>
+        <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary mb-4">
+          {t.contact.title}
+          <FaceSlightlySmilingPlus aria-hidden="true" className="inline-block ml-2 w-8 h-8 align-middle" />
+        </h1>
         <p className="text-muted-foreground text-lg">
           {t.contact.description}
         </p>

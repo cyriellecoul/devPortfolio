@@ -27,7 +27,7 @@ export function Navbar() {
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
           <Code2 className="w-8 h-8 text-primary group-hover:text-secondary transition-colors" />
-          <span className="font-headline text-xl font-bold tracking-tight">Cyrielle</span>
+          <span className="font-headline text-xl font-bold tracking-tight">Cyrielle - Analyste en Assurance Qualité</span>
         </Link>
 
         {/* Desktop Nav */}
